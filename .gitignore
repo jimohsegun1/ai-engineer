@@ -1,0 +1,19 @@
+# Python environment & cache
+venv/
+.env
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Databases and Vector Stores
+db/
+*.db
+*.sqlite
+*.sqlite3
+!data/checkpoints/.gitkeep
+
+# IDE & OS files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
