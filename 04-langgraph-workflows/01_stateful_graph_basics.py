@@ -41,9 +41,9 @@ class OrderState(TypedDict):
     status: str
 
 
-# ---------------------------------------------------------------------------
+# ----------------------------------------------------------------------
 # Node 1: Order Validation
-# ---------------------------------------------------------------------------
+# ----------------------------------------------------------------------
 def validate_order(state: OrderState) -> Dict[str, Any]:
     """Validates SKU presence, non-negative quantities, and computes order value."""
     print(f"\n[Node: validate_order] Processing Order: {state['order_id']}")
